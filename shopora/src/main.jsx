@@ -10,7 +10,7 @@ import './styles/global.css';
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     {/* Transitions are off so the URL-backed search box keeps the cursor in place. */}
-    <BrowserRouter useTransitions={false}>
+    <BrowserRouter basename={import.meta.env.BASE_URL} useTransitions={false}>
       <CartProvider>
         <WishlistProvider>
           <ToastProvider>
